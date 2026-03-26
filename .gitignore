@@ -1,2 +1,5 @@
 /db.sqlite3
 /mysite/my_settings.py
+__pycache__/
+*.py[cod]
+.venv/
